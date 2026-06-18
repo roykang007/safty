@@ -1,0 +1,6 @@
+{
+  "name": "(사)대한스마트안전협회",
+  "description": "(사)대한스마트안전협회(KSSA)의 모던하고 신뢰성 높은 최신 공식 리뉴얼 웹사이트입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
